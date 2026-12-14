@@ -13,6 +13,20 @@
 
 插件应先询问 Applicant、Sponsor 和签证类别。正式使用时，请在确认后指定有权处理的案件文件夹。
 
+## Windows 可选自动更新
+
+仅在信任仓库维护者及其后续更新时启用。请先从本仓库 johnz02/visa-plugins 的 main 分支安装插件，确认 visa-local 指向该 GitHub 仓库。其他本地同名市场不适用。需要 Windows、可运行脚本的 PowerShell、Git 和 Codex CLI（codex.exe）。
+
+从 GitHub 下载并解压仓库，在 AutoUpdate.ps1 所在文件夹打开 PowerShell，审阅脚本后执行一次：
+
+```powershell
+.\AutoUpdate.ps1 -Enable
+```
+
+首次执行会刷新插件，在当前用户的本地应用数据目录保存脚本副本，并注册 Windows 计划任务 VisaFiling-GitHub-Update。登录期间每小时检查 main 的提交号，变化后刷新市场并重新安装插件。失败会在下次检查时重试。更新后请在新对话中使用。脚本本身不会自动更新，也不会读取案件目录。
+
+停用时在同一文件夹运行 `.\AutoUpdate.ps1 -Disable`，或从 Windows 任务计划程序删除上述任务。停用不会卸载插件。
+
 ## 整理方式
 
 | 材料 | 文件名示例 |
