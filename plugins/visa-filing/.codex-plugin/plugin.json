@@ -1,0 +1,13 @@
+{
+  "name": "visa-filing",
+  "version": "1.0.0",
+  "description": "整理签证材料前先确认申请人、担保人和签证类别。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "签证材料整理",
+    "shortDescription": "先确认申请人、担保人和签证类别，再分类、命名与合并材料。",
+    "defaultPrompt": [
+      "帮我整理签证材料，请先确认本案的三项信息。"
+    ]
+  }
+}
